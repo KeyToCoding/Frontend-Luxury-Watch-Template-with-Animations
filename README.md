@@ -32,4 +32,4 @@ The site is fully responsive, delivering a flawless experience across Desktop, T
 
 ## 🔗 Deployment
 - **Live URL:** [Insert Vercel/Netlify Link Here]
-- **Repository:** [Insert GitHub Link Here]
+- **Repository:** [KeyToCoding/Frontend-Luxury-Watch-Template-with-Animations](https://github.com/KeyToCoding/Frontend-Luxury-Watch-Template-with-Animations)
