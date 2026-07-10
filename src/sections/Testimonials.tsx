@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import React, { useState, useEffect } from "react";
@@ -49,9 +50,9 @@ export default function Testimonials() {
   // Framer Motion fade/slide variants
   const slideVariants = {
     initial: { opacity: 0, y: 15 },
-    animate: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as unknown } },
-    exit: { opacity: 0, y: -15, transition: { duration: 0.4, ease: "easeIn" as unknown } },
-  } as unknown;
+    animate: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as any } },
+    exit: { opacity: 0, y: -15, transition: { duration: 0.4, ease: "easeIn" as any } },
+  } as any;
 
   const pressLogos = [
     "THE HODINKEE JOURNAL",

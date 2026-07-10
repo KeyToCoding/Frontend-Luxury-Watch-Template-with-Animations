@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import React, { useState, useEffect } from "react";
@@ -32,7 +33,7 @@ export default function Navbar() {
       opacity: 1,
       transition: {
         duration: 0.6,
-        ease: [0.16, 1, 0.3, 1] as unknown,
+        ease: [0.16, 1, 0.3, 1] as any,
         staggerChildren: 0.08,
         delayChildren: 0.1,
       },
@@ -42,7 +43,7 @@ export default function Navbar() {
       opacity: 0,
       transition: {
         duration: 0.5,
-        ease: [0.76, 0, 0.24, 1] as unknown,
+        ease: [0.76, 0, 0.24, 1] as any,
         staggerChildren: 0.05,
         staggerDirection: -1,
       },
@@ -51,9 +52,9 @@ export default function Navbar() {
 
   const linkVariants = {
     hidden: { y: 30, opacity: 0 },
-    visible: { y: 0, opacity: 1, transition: { ease: "easeOut" as unknown, duration: 0.4 } },
-    exit: { y: -20, opacity: 0, transition: { ease: "easeIn" as unknown, duration: 0.3 } },
-  } as unknown;
+    visible: { y: 0, opacity: 1, transition: { ease: "easeOut" as any, duration: 0.4 } },
+    exit: { y: -20, opacity: 0, transition: { ease: "easeIn" as any, duration: 0.3 } },
+  } as any;
 
   return (
     <>

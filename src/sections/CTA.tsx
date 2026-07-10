@@ -31,7 +31,6 @@ export default function CTA() {
   };
 
   const handleMouseLeave = () => {
-    setIsHovered(false);
     setPosition({ x: 0, y: 0 });
   };
 
@@ -66,7 +65,6 @@ export default function CTA() {
         <div
           ref={containerRef}
           onMouseMove={handleMouseMove}
-          onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={handleMouseLeave}
           className="p-10 cursor-pointer flex items-center justify-center"
         >

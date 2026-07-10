@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import React, { useRef } from "react";
@@ -34,7 +35,7 @@ export default function Philosophy() {
       opacity: 1,
       transition: {
         duration: 0.8,
-        ease: [0.16, 1, 0.3, 1] as unknown,
+        ease: [0.16, 1, 0.3, 1] as any,
       },
     },
   };
