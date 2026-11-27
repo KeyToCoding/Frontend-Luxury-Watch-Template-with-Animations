@@ -1,6 +1,6 @@
 # TITAN - Luxury Watch Brand Experience
 
-A modern, animated, and premium one-page website built for a fictional luxury watch brand, "TITAN". This project was developed as a submission for the Converge Digitals Frontend Developer Challenge.
+A modern, animated, and premium one-page website built for a watch-brand concept called "TITAN". This project was developed as a submission for the Converge Digitals Frontend Developer Challenge.
 
 ## ⌚ Brand Category
 **Luxury watch / luxury product brand**
@@ -13,7 +13,7 @@ The goal was to create an ultra-premium, cinematic digital experience that refle
 
 ## 🚀 Animation & 3D Stack
 - **Framework:** Next.js (React) + Tailwind CSS
-- **Animation Libraries:** 
+- **Animation Libraries:**
   - **Framer Motion:** Used for smooth page load reveals, staggered text animations, and complex layout transitions.
   - **GSAP (GreenSock):** Used for advanced scroll-linked animations, specifically the pinning and scrubbed timeline in the "Craftsmanship" section.
 - **3D Elements:**
@@ -22,14 +22,25 @@ The goal was to create an ultra-premium, cinematic digital experience that refle
   - **Interactive 3D:** The watch responds to mouse parallax on the hero screen, rotates dynamically to highlight features during scroll, and allows interactive strap color customization in the configurator.
 
 ## 🧠 Important Technical Decisions
-1. **Procedural 3D over GLTF:** To ensure **instant load times**, the 3D watch was built programmatically using Three.js primitives. This guarantees a highly performant 3D experience with zero network overhead for 3D assets, solving the common issue of slow-loading WebGL websites.
+1. **Procedural 3D over GLTF:** The watch is built from Three.js primitives, avoiding a separate GLTF model download. Rendering performance still depends on the device and browser.
 2. **Scroll-Driven Camera Orchestration:** In the Craftsmanship section, instead of swapping images, GSAP ScrollTrigger drives the camera coordinates and rotation of the 3D canvas, creating a seamless, cinematic deep-dive into the watch's anatomy.
 3. **Optimized Rendering:** `dynamic` imports with `ssr: false` are utilized for all `Canvas` components to prevent Next.js hydration mismatches and delay WebGL initialization until the client is ready.
 4. **Mobile First 3D:** The camera FOV and layouts are dynamically balanced using Tailwind grid systems to ensure the 3D canvas doesn't cause horizontal overflow on mobile devices.
 
 ## 📱 Responsiveness
-The site is fully responsive, delivering a flawless experience across Desktop, Tablet, and Mobile devices. Font scales, padding, and 3D camera bounds have been carefully tuned for smaller screens.
+The layout includes responsive styling for desktop and smaller screens. WebGL performance and interaction behaviour should be checked on target devices.
 
-## 🔗 Deployment
-- **Live URL:** [Insert Vercel/Netlify Link Here]
-- **Repository:** [KeyToCoding/Frontend-Luxury-Watch-Template-with-Animations](https://github.com/KeyToCoding/Frontend-Luxury-Watch-Template-with-Animations)
+## Run locally
+
+```bash
+git clone https://github.com/KeyToCoding/Frontend-Luxury-Watch-Template-with-Animations.git
+cd Frontend-Luxury-Watch-Template-with-Animations
+npm install
+npm run dev
+```
+
+Open **http://localhost:3000**. Run `npm run build` and `npm start` for a production build. This is a frontend challenge submission, not a storefront or an affiliation with a watch manufacturer.
+
+## Author
+
+[Kartikey Vishwakarma](https://github.com/KeyToCoding) · [LinkedIn](https://www.linkedin.com/in/kartikey28/)
